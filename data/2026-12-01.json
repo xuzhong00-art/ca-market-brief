@@ -1,0 +1,619 @@
+{
+ "date": "2026-12-01",
+ "weekday": "周二",
+ "snapshot": "2026-12-01 10:01 ET 盘中（开盘约 31 分钟）",
+ "market_state": "REGULAR",
+ "vr_note": "量比 = 当日成交量 ÷ (3个月日均量 × 0.08)，0.08 为截至快照时已开盘 31 分钟/6.5h 的时长占比。开盘首半小时成交结构偏前置，量比普遍偏高，2–3 倍属正常区间，重点看 ≥5 的。⚠️≥3，🔥≥8。",
+ "gainers": [
+  [
+   1,
+   "CBRS.TO",
+   "Cerebras CDR",
+   "17.82",
+   "+26.38%",
+   "32.6B*",
+   "AI芯片(晶圆级) CDR",
+   18.4
+  ],
+  [
+   2,
+   "BE.TO",
+   "Bloom Energy CDR",
+   "17.46",
+   "+15.70%",
+   "81.3B*",
+   "燃料电池 CDR",
+   19.7
+  ],
+  [
+   3,
+   "HUT.TO",
+   "Hut 8",
+   "91.17",
+   "+13.14%",
+   "10.9B",
+   "比特币矿机/AI数据中心",
+   4.0
+  ],
+  [
+   4,
+   "KEEL.TO",
+   "Keel Infrastructure",
+   "2.43",
+   "+10.96%",
+   "1.5B",
+   "AI数据中心/电力",
+   4.0
+  ],
+  [
+   5,
+   "AUXX.V",
+   "Gold X2 Mining",
+   "4.07",
+   "+10.00%",
+   "416M",
+   "黄金勘探(安大略)",
+   2.3
+  ],
+  [
+   6,
+   "HIVE.TO",
+   "HIVE Digital",
+   "2.25",
+   "+8.70%",
+   "623M",
+   "比特币矿机/AI算力",
+   4.1
+  ],
+  [
+   7,
+   "SXGC.TO",
+   "Southern Cross Gold",
+   "7.96",
+   "+8.45%",
+   "2.1B",
+   "黄金勘探(澳洲维州)",
+   2.1
+  ],
+  [
+   8,
+   "MSTR.TO",
+   "Strategy CDR",
+   "5.83",
+   "+8.16%",
+   "48.0B*",
+   "比特币财库 CDR",
+   3.1
+  ],
+  [
+   9,
+   "COIN.TO",
+   "Coinbase CDR",
+   "6.75",
+   "+8.00%",
+   "33.3B*",
+   "加密交易所 CDR",
+   4.4
+  ],
+  [
+   10,
+   "HOOD.TO",
+   "Robinhood CDR",
+   "12.07",
+   "+7.29%",
+   "89.2B*",
+   "互联网券商 CDR",
+   3.2
+  ],
+  [
+   11,
+   "ABXX.TO",
+   "Abaxx Technologies",
+   "14.57",
+   "+6.96%",
+   "566M",
+   "商品交易所/金融科技",
+   3.3
+  ],
+  [
+   12,
+   "GSKR.V",
+   "Goldsky Resources",
+   "2.37",
+   "+6.76%",
+   "440M",
+   "黄金勘探",
+   0.8
+  ],
+  [
+   13,
+   "XNDU.TO",
+   "Xanadu Quantum",
+   "3.33",
+   "+6.73%",
+   "1.1B",
+   "量子计算",
+   3.4
+  ],
+  [
+   14,
+   "NEO.TO",
+   "Neo Performance",
+   "26.83",
+   "+5.75%",
+   "1.2B",
+   "稀土磁材",
+   1.9
+  ],
+  [
+   15,
+   "VRT.TO",
+   "Vertiv CDR",
+   "14.70",
+   "+5.68%",
+   "103.3B*",
+   "数据中心电力/散热 CDR",
+   2.4
+  ],
+  [
+   16,
+   "CRWV.TO",
+   "CoreWeave CDR",
+   "9.53",
+   "+5.65%",
+   "38.1B*",
+   "AI云算力 CDR",
+   7.8
+  ],
+  [
+   17,
+   "LUME.TO",
+   "Lumentum CDR",
+   "12.34",
+   "+5.65%",
+   "71.4B*",
+   "光通信器件 CDR",
+   6.5
+  ],
+  [
+   18,
+   "PLTR.TO",
+   "Palantir CDR",
+   "13.31",
+   "+5.47%",
+   "579.6B*",
+   "AI数据分析 CDR",
+   2.8
+  ],
+  [
+   19,
+   "MACK.V",
+   "Mackay Gold & Silver",
+   "2.54",
+   "+4.98%",
+   "225M",
+   "金银勘探",
+   15.2
+  ],
+  [
+   20,
+   "SMCI.TO",
+   "Super Micro CDR",
+   "7.98",
+   "+4.58%",
+   "22.4B*",
+   "AI服务器 CDR",
+   2.3
+  ],
+  [
+   21,
+   "SOIL.TO",
+   "Saturn Oil & Gas",
+   "7.46",
+   "+4.56%",
+   "1.3B",
+   "油气(萨省/阿省轻油)",
+   2.1
+  ],
+  [
+   22,
+   "MRV.TO",
+   "Marvell CDR",
+   "24.52",
+   "+4.52%",
+   "181.8B*",
+   "数据中心芯片 CDR",
+   4.6
+  ],
+  [
+   23,
+   "AMD.TO",
+   "AMD CDR",
+   "11.50",
+   "+4.45%",
+   "1002.3B*",
+   "AI芯片 CDR",
+   3.1
+  ],
+  [
+   24,
+   "WGX.TO",
+   "Westgold Resources",
+   "5.45",
+   "+4.41%",
+   "5.1B",
+   "黄金(澳洲)",
+   1.5
+  ],
+  [
+   25,
+   "FDY.TO",
+   "Faraday Copper",
+   "3.47",
+   "+4.20%",
+   "1.5B",
+   "铜开发(亚利桑那)",
+   0.5
+  ],
+  [
+   26,
+   "TNZ.TO",
+   "Tenaz Energy",
+   "46.76",
+   "+4.14%",
+   "1.5B",
+   "油气(荷兰/加拿大)",
+   1.0
+  ],
+  [
+   27,
+   "HBM.TO",
+   "Hudbay Minerals",
+   "28.17",
+   "+4.14%",
+   "12.5B",
+   "铜(秘鲁/马尼托巴)",
+   1.6
+  ],
+  [
+   28,
+   "EFR.TO",
+   "Energy Fuels",
+   "8.84",
+   "+4.12%",
+   "2.3B",
+   "铀/稀土",
+   2.1
+  ],
+  [
+   29,
+   "NVDA.TO",
+   "NVIDIA CDR",
+   "35.21",
+   "+4.08%",
+   "5252.1B*",
+   "AI芯片 CDR",
+   3.9
+  ],
+  [
+   30,
+   "CS.TO",
+   "Capstone Copper",
+   "9.17",
+   "+3.85%",
+   "7.0B",
+   "铜(智利/美国)",
+   1.4
+  ]
+ ],
+ "losers": [
+  [
+   1,
+   "BTQ.NE",
+   "BTQ Technologies",
+   "2.60",
+   "-8.77%",
+   "390M",
+   "后量子安全/量子软件",
+   9.7
+  ],
+  [
+   2,
+   "GTII.CN",
+   "Green Thumb",
+   "9.31",
+   "-5.96%",
+   "2.0B",
+   "美国大麻(MSO)",
+   3.7
+  ],
+  [
+   3,
+   "BIP.TO",
+   "Brookfield Infrastructure",
+   "66.22",
+   "-5.76%",
+   "74.4B",
+   "全球基建(公用/运输/数据)",
+   8.1
+  ],
+  [
+   4,
+   "ATRL.TO",
+   "AtkinsRéalis",
+   "86.14",
+   "-5.27%",
+   "13.6B",
+   "工程咨询/核电",
+   7.0
+  ],
+  [
+   5,
+   "BYD.TO",
+   "Boyd Group",
+   "105.91",
+   "-3.81%",
+   "2.9B",
+   "汽车碰撞维修",
+   1.6
+  ],
+  [
+   6,
+   "QBR-B.TO",
+   "Quebecor",
+   "59.11",
+   "-3.81%",
+   "13.2B",
+   "电信/媒体",
+   1.9
+  ],
+  [
+   7,
+   "NFI.TO",
+   "NFI Group",
+   "24.62",
+   "-3.53%",
+   "2.9B",
+   "客车制造",
+   4.7
+  ],
+  [
+   8,
+   "CFP.TO",
+   "Canfor",
+   "15.12",
+   "-2.70%",
+   "1.8B",
+   "木材",
+   1.0
+  ],
+  [
+   9,
+   "GOOS.TO",
+   "Canada Goose",
+   "11.06",
+   "-2.56%",
+   "1.0B",
+   "奢侈服饰",
+   2.3
+  ],
+  [
+   10,
+   "TCL-A.TO",
+   "Transcontinental",
+   "5.78",
+   "-2.36%",
+   "484M",
+   "印刷包装",
+   1.0
+  ],
+  [
+   11,
+   "TRI.TO",
+   "Thomson Reuters",
+   "150.24",
+   "-2.36%",
+   "65.1B",
+   "信息服务",
+   1.1
+  ],
+  [
+   12,
+   "VHI.TO",
+   "Vitalhub",
+   "6.22",
+   "-2.05%",
+   "395M",
+   "医疗软件",
+   4.7
+  ],
+  [
+   13,
+   "RBA.TO",
+   "RB Global",
+   "134.47",
+   "-1.95%",
+   "24.4B",
+   "资产拍卖平台",
+   2.4
+  ],
+  [
+   14,
+   "DOO.TO",
+   "BRP",
+   "86.84",
+   "-1.83%",
+   "6.2B",
+   "动力运动车",
+   0.9
+  ],
+  [
+   15,
+   "OGG.V",
+   "Osisko Gold Group",
+   "2.97",
+   "-1.66%",
+   "938M",
+   "黄金勘探/权利金",
+   2.5
+  ],
+  [
+   16,
+   "SJ.TO",
+   "Stella-Jones",
+   "67.19",
+   "-1.57%",
+   "3.7B",
+   "木制品(电杆/铁路枕木)",
+   1.1
+  ],
+  [
+   17,
+   "BHC.TO",
+   "Bausch Health",
+   "12.09",
+   "-1.47%",
+   "4.5B",
+   "制药",
+   1.5
+  ],
+  [
+   18,
+   "PANW.TO",
+   "Palo Alto Networks CDR",
+   "46.47",
+   "-1.42%",
+   "473.8B*",
+   "网络安全 CDR",
+   6.3
+  ],
+  [
+   19,
+   "DNG.TO",
+   "Dynacor Group",
+   "5.67",
+   "-1.39%",
+   "238M",
+   "黄金选矿(秘鲁)",
+   3.8
+  ],
+  [
+   20,
+   "OTEX.TO",
+   "Open Text",
+   "33.68",
+   "-1.35%",
+   "8.1B",
+   "企业软件",
+   0.7
+  ],
+  [
+   21,
+   "WELL.TO",
+   "WELL Health",
+   "3.29",
+   "-1.35%",
+   "846M",
+   "数字医疗",
+   1.2
+  ],
+  [
+   22,
+   "ITR.V",
+   "Integra Resources",
+   "2.21",
+   "-1.34%",
+   "449M",
+   "黄金开发(爱达荷)",
+   5.6
+  ],
+  [
+   23,
+   "WSP.TO",
+   "WSP Global",
+   "188.02",
+   "-1.33%",
+   "25.3B",
+   "工程咨询",
+   1.1
+  ],
+  [
+   24,
+   "RCI-B.TO",
+   "Rogers Communications",
+   "49.59",
+   "-1.31%",
+   "26.8B",
+   "电信",
+   0.6
+  ],
+  [
+   25,
+   "GIL.TO",
+   "Gildan Activewear",
+   "50.73",
+   "-1.28%",
+   "9.4B",
+   "服装制造",
+   0.4
+  ],
+  [
+   26,
+   "DSG.TO",
+   "Descartes Systems",
+   "128.95",
+   "-1.26%",
+   "11.0B",
+   "物流软件",
+   1.3
+  ],
+  [
+   27,
+   "SNDK.TO",
+   "SanDisk CDR",
+   "17.15",
+   "-1.26%",
+   "146.1B*",
+   "存储 CDR",
+   6.4
+  ],
+  [
+   28,
+   "FNV.TO",
+   "Franco-Nevada",
+   "365.75",
+   "-1.23%",
+   "70.6B",
+   "贵金属权利金",
+   1.2
+  ],
+  [
+   29,
+   "QSR.TO",
+   "Restaurant Brands",
+   "107.73",
+   "-1.20%",
+   "49.3B",
+   "快餐连锁",
+   0.9
+  ],
+  [
+   30,
+   "DBM.TO",
+   "Doman Building Materials",
+   "9.99",
+   "-1.19%",
+   "878M",
+   "建材分销",
+   1.8
+  ]
+ ],
+ "table_notes": [
+  "带 * 的 CDR 行市值为美股母公司总市值的加元换算（TradingView 口径），非加拿大挂牌份额；CDR 现价/涨跌/成交量取 .TO 主挂牌（Yahoo v7 quote）。",
+  "Yahoo 80+80 行时间戳均为 12/01 10:00–10:01 ET，无停牌僵尸行。剔除 2 行：NTLX.V（NeuroThera Labs +11.1%，Yahoo 市值 $424M 用的是 9/2 14:1 并股前股数，真实市值约 $69M 不达 $200M 门槛，且日均量仅 1.6 千股）；ZNVD.NE（NVIDIA 无保荐 CDR，与 NVDA.TO 同一标的，仅 483 股）。",
+  "TradingView 交叉验证：涨幅榜 30 只中 TV 前 60 行（stock+dr）覆盖 27 只、方向一致（TV 延迟 15 分钟，幅度差 1–4pt 属正常）；TNZ/SLS 在 TV 60 行外，用 symbol lookup 核对为当日成交。跌幅榜 BTQ.NE（Cboe 主挂牌）TV lookup 显示 -11.9%、Yahoo -7.7%（同为滞后/实时差异，以 Yahoo 为准）；BYD/CFP/RBA/DOO/OGG/SJ/BHC/DSG/DBM 均 lookup 核对为当日成交。"
+ ],
+ "sectors_html": "<ul><li><strong>大盘：</strong>TSX 开盘 +0.3% 至 35,061，12 月首日由商品股带动；昨日收 34,951（+0.3%）但 11 月累跌 1.9%。宏观背景：美股期货盘前标普 +0.65%、纳指 +0.9%，VIX 回落至 20.5；布油/WTI $83.7（+1.6%）、金 $3,693（+0.75%）、比特币 $61.2K（+2.7%，从上周 $57.8K 低点反弹）。本周焦点：加拿大六大行 Q4 财报（周二 Scotiabank 起）、周三 BoC 利率决议。</li><li><strong>涨幅榜主线一：AI 算力/电力链经 CDR 传导（30 席中 14 席 CDR）。</strong>Cerebras CDR +26.4% 居榜首（量比 18 🔥）：今晨宣布与 Nvidia 多年合作——Nvidia GB300 NVL72 做 prompt 处理、Cerebras CS-3 做 token 生成，由 Dynamo 框架协调，客户数据中心已开始部署；美股 CBRS 盘前 +20%（自 5 月 IPO 价 $185 跌去 46% 后的空头回补式反弹）。Bloom Energy CDR +15.7%（量比 20 🔥）：昨日母股 +18.7% 后今晨盘前再 +8%，驱动为 SpaceX 数据中心燃料电池供电报道。Vertiv CDR +5.7%、CoreWeave CDR +5.7%（量比 7.8 ⚠️）、Lumentum CDR +5.7%（量比 6.5 ⚠️，光通信续涨）、Palantir CDR +5.5%、Super Micro CDR +4.6%、Marvell CDR +4.5%（量比 4.6）、AMD CDR +4.5%、NVIDIA CDR +4.1%（80 万股、量比 3.9）、Broadcom CDR +3.6%（周四 12/4 财报前）。</li><li><strong>涨幅榜主线二：比特币反弹 + Hut 8 资产重组。</strong>Hut 8 +13.1%（量比 4.0 ⚠️）：今晨公告与控股子公司 American Bitcoin（ABTC）达成最高 US$4.6 亿的「场地回购」协议——Hut 8 可通知 ABTC 在 45 天内撤出 4 个矿场（Vega/Medicine Hat/Drumheller/Salt Creek），已对约 200MW 发出撤离通知，释放电力容量转向 AI/HPC；叠加比特币 +2.7% 至 $61.2K，加密链集体反弹：HIVE Digital +8.7%（76 万股、量比 4.1 ⚠️）、Strategy CDR +8.2%、Coinbase CDR +8.0%（量比 4.4 ⚠️）、Robinhood CDR +7.3%、Keel Infrastructure +11.0%（113 万股、量比 4.0 ⚠️；前 Bitfarms，已清仓全部 BTC 转型 AI 数据中心，Moses Lake 2027 产收，随 Hut 8/算力链反弹）、Xanadu Quantum +6.7%（量比 3.4 ⚠️）、Abaxx +7.0%。</li><li><strong>涨幅榜主线三：商品——铜/油/金/铀全线走强。</strong>铜：Hudbay +4.1%、Capstone +3.9%、Faraday +4.2%、Amerigo +3.6%；油气：Saturn +4.6%、Tenaz +4.1%、Valeura +3.7%（油价 +1.6%）；铀/稀土：Energy Fuels +4.1%、Neo Performance +5.8%；黄金勘探跟涨金价（$3,693 +0.75%）：Southern Cross Gold +8.5%（今日公告 Sunday Creek 地下钻探启动、14 台钻机运转、2027 年 2 月增至 24 台、H1 2027 出首份资源量估算）、Gold X2 +10.0%（3.1 万股薄量）、Goldsky +6.8%、Mackay Gold & Silver +5.0%（量比 15 🔥，TSXV 小盘 6.8 万股已超全日均量）、Westgold +4.4%。</li><li><strong>跌幅榜主线：风险偏好回归下的防御/高股息回吐，无财报级利空。</strong>跌幅榜整体温和（第 10 名起跌幅已 <2.4%），为典型「risk-on 日」结构：Brookfield Infrastructure -5.8%（67 万股、量比 8.1 🔥）——11/19 完成 BIP/BIPC 合并为单一公司 BIP Inc.、11/23 新代码开始交易，昨日随 11 月底指数调仓买盘 +5.7% 创 52 周新高 US$51.03（纽交所成交 949 万股 = 日均 1.8 倍），今日调仓买盘消失后回吐；AtkinsRéalis -5.3%（29 万股、量比 7.0 ⚠️）：未见当日公告，11/5 Q3 下调区域工程业务 2026 增长指引（中东疲软）后股价承压，今日为 11/25 低点 $83 后的反弹夭折；Quebecor -3.8%、Rogers -1.3%（电信防御股被轮出）；Thomson Reuters -2.4%（连续第二日，昨日 -3.0%）；Restaurant Brands -1.2%、GFL -1.1%、WSP -1.3%、CAE -1.1%、Extendicare -1.1%（防御/基建）。</li><li><strong>跌幅榜其他：</strong>BTQ Technologies -7.7%（Cboe 线 6.9 万股、量比 9.7 🔥）——11/27 +25.8%、11/30 +9.8% 两日暴涨后获利了结，今晨 CEO 发公开信回应 CIRG 对 Anthropic 格密码研究的评估（并非利空，但两日累涨 38% 后高位换手；Nasdaq 母股盘前 +8.8% 与加拿大线背离，反映 TSX 开盘后的抛压）；Green Thumb -6.0%（昨日 +8.2% 后回吐，美国大麻 MSO 板块波动；量比 3.7 ⚠️）；Boyd Group -3.8%（NYSE 双挂牌首周持续走弱，Q3 利润率仅 4.3%）；NFI Group -3.5%（量比 4.7 ⚠️，客车制造无新公告）；Canfor -2.7%（木材）；Canada Goose -2.6%；Vitalhub -2.1%（量比 4.7 ⚠️）；Integra -1.3%（量比 5.6 ⚠️，金矿开发商逆板块回落）；CDR 跌幅：Palo Alto CDR -1.4%（量比 6.3 ⚠️，网络安全在 AI 硬件日被轮出）、SanDisk CDR -1.3%（72 万股、量比 6.4 ⚠️，昨日 +5.8% 后存储链歇脚）、Adobe CDR -1.2%。</li></ul>",
+ "anomalies_html": "<ul><li>🔥 <strong>BE.TO 量比 20</strong>（+15.7%，14.4 万股 vs .TO 日均 9.2 万）：Bloom Energy CDR，母股昨日 +18.7%、今晨盘前再 +8%，SpaceX 数据中心燃料电池供电报道点燃「AI 电力」交易；开盘半小时成交已达全日均量 1.6 倍，为真实资金流入。注意 BE 今年已六次单日 +18%，12 月历史上四年里有四年跌 >10%，波动极高。</li><li>🔥 <strong>CBRS.TO 量比 18</strong>（+26.4%，4.9 万股 vs 日均 3.3 万）：Cerebras CDR，Nvidia 多年合作协议（分离式推理架构）是实质性基本面利好，母股盘前 +20%、分析师目标中位 $207。CDR 日均基数小放大量比，但 30 分钟成交超全日均量 1.5 倍是明确的买盘。今日加股涨幅王。</li><li>🔥 <strong>MACK.V 量比 15</strong>（+5.0%，6.8 万股 vs 日均 5.6 万）：Mackay Gold & Silver，未见当日公告，TSXV 小盘金银勘探随金价 +0.75% 放量，开盘半小时效应，勿作为信号。</li><li>🔥 <strong>BTQ.NE 量比 9.7</strong>（-7.7%，6.9 万股 vs 日均 8.9 万）：BTQ Technologies 两日累涨 38% 后高位换手。今晨 CEO 公开信谈「加密敏捷性」属营销性质；Nasdaq 母股盘前 +8.8% 与 Cboe 线 -7.7% 方向相反——加拿大线开盘抛压更重，关注美股开盘后是否收敛。</li><li>🔥 <strong>BIP.TO 量比 8.1</strong>（-5.8%，67 万股 vs 日均 103 万）：Brookfield Infrastructure 新公司（BIP Inc.）昨日指数调仓日 +5.7% 创 52 周新高后今日回吐，属被动资金流造成的「涨一天跌一天」，非基本面变化；Q3 营收 +9.7%、股息 US$0.455/季不变。</li><li>⚠️ <strong>CRWV.TO 量比 7.8</strong>（+5.7%，33 万股）：CoreWeave CDR 随 Cerebras/Nvidia 推理合作消息及算力链反弹，连续第二日放量（昨日 +7.8%、量比 4.1）。</li><li>⚠️ <strong>ATRL.TO 量比 7.0</strong>（-5.3%，29 万股 vs 日均 52 万）：AtkinsRéalis 未见当日公告，Q3 后下调 2026 区域增长指引的阴影持续，今日跌幅在 TSX 大盘股中最大，值得盯一下盘中是否有分析师评级/项目消息。</li><li>⚠️ <strong>LUME.TO 6.5 / SNDK.TO 6.4 / PANW.TO 6.3 / ITR.V 5.6 / NFI.TO 4.7 / VHI.TO 4.7 / MRV.TO 4.6 / COIN.TO 4.4 / HIVE.TO 4.1 / HUT.TO 4.0 / KEEL.TO 4.0 / NVDA.TO 3.9</strong>：Hut 8（US$4.6 亿 ABTC 场地回购、转向 AI/HPC）与 Lumentum/Marvell/NVIDIA/CoreWeave/Coinbase/HIVE/Keel 为算力+加密链随板块放量，方向与母股/比特币一致；SanDisk CDR 昨日 +5.8% 后 -1.3% 高位换手；Palo Alto CDR 被轮出；Integra/NFI/Vitalhub 为中小盘开盘效应，无消息。</li><li>开盘 31 分钟量比口径说明：以 0.08 时长占比折算，开盘集中成交使 2–3 倍属正常区间；今日 60 只中量比 ≥3 的有 22 只，但剔除开盘效应后真正「消息+放量」的只有 Cerebras（Nvidia 合作）、Bloom（SpaceX 电力）、Hut 8（ABTC 协议）、Brookfield Infra（指数调仓回吐）、BTQ（两日暴涨后换手）五组。</li></ul>",
+ "digest": "开盘 31 分钟：TSX +0.3% 至 35,061，12 月首日商品股领涨，油 +1.6%、金 +0.75%、比特币 +2.7% 至 $61.2K；本周看六大行财报+周三 BoC 决议。涨幅榜由 AI 算力/电力 CDR 主导（30 席 14 席 CDR）：Cerebras CDR +26.4% 居首（Nvidia 多年推理合作，量比 18🔥）、Bloom Energy CDR +15.7%（SpaceX 数据中心供电，量比 20🔥）、Vertiv/CoreWeave/Lumentum/Palantir CDR +5.5~5.7%、AMD/NVIDIA CDR +4%；本土 Hut 8 +13.1%（US$4.6 亿 ABTC 场地回购转 AI/HPC）、Keel +11.0%、HIVE +8.7%、Xanadu +6.7%；铜（Hudbay/Capstone/Faraday +4%）、油气（Saturn/Tenaz +4~5%）、黄金勘探（Southern Cross +8.5% 地下钻探启动）全线走强。跌幅榜温和、无财报级利空：Brookfield Infra -5.8%（昨日指数调仓 +5.7% 后回吐，量比 8.1🔥）、AtkinsRéalis -5.3%（量比 7.0⚠️，无公告）、BTQ -7.7%（两日 +38% 后换手，量比 9.7🔥）、Green Thumb -6.0%、Quebecor -3.8%、Thomson Reuters -2.4%、电信/防御股被轮出。"
+}
