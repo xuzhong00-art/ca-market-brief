@@ -1,0 +1,620 @@
+{
+ "date": "2026-12-03",
+ "weekday": "周四",
+ "snapshot": "2026-12-03 16:00 ET 收盘（补跑：早盘未执行，取全日收盘数据）",
+ "market_state": "CLOSED",
+ "note": "本期为补跑：电脑早上未在线，18:35 PT 补抓，榜单为 12/03 全日收盘口径（非早盘 10:00 快照），量比按全天 1.0 计。S&P/TSX 综合指数收涨 0.18%，材料、公用事业领涨。",
+ "vr_note": "量比 = 当日成交量 ÷ 3个月日均量（收盘数据，开盘时长占比 1.0）。全天口径下 ≥2 已偏活跃，⚠️≥3，🔥≥8。CDR 量比以 TSX 挂牌的 TradingView 90 日均量为基数；新挂牌 CDR 无 90 日均量则用 30 日均量或留空。",
+ "gainers": [
+  [
+   1,
+   "QNC.V",
+   "Quantum eMotion",
+   "2.78",
+   "+38.31%",
+   "634M",
+   "量子随机数/网络安全",
+   6.9
+  ],
+  [
+   2,
+   "CPX.TO",
+   "Capital Power",
+   "82.56",
+   "+19.70%",
+   "13.0B",
+   "独立发电(IPP)",
+   11.1
+  ],
+  [
+   3,
+   "ABXX.TO",
+   "Abaxx Technologies",
+   "15.87",
+   "+15.84%",
+   "617M",
+   "商品交易所/清算",
+   1.6
+  ],
+  [
+   4,
+   "PANW.TO",
+   "Palo Alto Networks CDR",
+   "53.91",
+   "+14.07%",
+   "473B*",
+   "网络安全(CDR)",
+   8.5
+  ],
+  [
+   5,
+   "CRWD.TO",
+   "CrowdStrike CDR",
+   "16.77",
+   "+13.46%",
+   "351B*",
+   "网络安全(CDR)",
+   2.7
+  ],
+  [
+   6,
+   "SNDK.TO",
+   "SanDisk CDR",
+   "19.57",
+   "+12.34%",
+   "146B*",
+   "存储芯片(CDR)",
+   2.3
+  ],
+  [
+   7,
+   "NBIS.TO",
+   "Nebius CDR",
+   "16.42",
+   "+12.16%",
+   "42.7B*",
+   "AI云算力(CDR)",
+   null
+  ],
+  [
+   8,
+   "FTNT.TO",
+   "Fortinet CDR",
+   "20.97",
+   "+11.25%",
+   "155B*",
+   "网络安全(CDR)",
+   2.2
+  ],
+  [
+   9,
+   "TCS.TO",
+   "Tecsys",
+   "43.00",
+   "+10.97%",
+   "620M",
+   "医疗供应链软件",
+   2.6
+  ],
+  [
+   10,
+   "TVK.TO",
+   "TerraVest Industries",
+   "124.68",
+   "+10.15%",
+   "2.67B",
+   "工业设备/储罐",
+   2.0
+  ],
+  [
+   11,
+   "XNDU.TO",
+   "Xanadu Quantum",
+   "4.27",
+   "+8.93%",
+   "1.35B",
+   "量子计算",
+   3.5
+  ],
+  [
+   12,
+   "IBM.TO",
+   "IBM CDR",
+   "40.25",
+   "+8.73%",
+   "340B*",
+   "IT服务/量子(CDR)",
+   3.4
+  ],
+  [
+   13,
+   "TA.TO",
+   "TransAlta",
+   "21.24",
+   "+8.48%",
+   "6.72B",
+   "独立发电(IPP)",
+   2.8
+  ],
+  [
+   14,
+   "ANTH.TO",
+   "Anthropic CDR",
+   "43.38",
+   "+8.34%",
+   "2.13T*",
+   "AI大模型(CDR)",
+   null
+  ],
+  [
+   15,
+   "REAL.TO",
+   "Real Matters",
+   "3.11",
+   "+7.99%",
+   "231M",
+   "房贷估价服务",
+   1.2
+  ],
+  [
+   16,
+   "ZDC.V",
+   "Zedcor",
+   "4.92",
+   "+7.66%",
+   "555M",
+   "移动安防监控",
+   2.7
+  ],
+  [
+   17,
+   "CSCO.TO",
+   "Cisco CDR",
+   "51.91",
+   "+7.50%",
+   "570B*",
+   "网络设备/安全(CDR)",
+   3.8
+  ],
+  [
+   18,
+   "WJX.TO",
+   "Wajax",
+   "38.34",
+   "+7.46%",
+   "839M",
+   "工业设备分销",
+   3.1
+  ],
+  [
+   19,
+   "NCX.V",
+   "NorthIsle Copper and Gold",
+   "2.80",
+   "+7.28%",
+   "934M",
+   "铜金勘探(BC)",
+   0.7
+  ],
+  [
+   20,
+   "BTQ.NE",
+   "BTQ Technologies",
+   "4.13",
+   "+7.27%",
+   "619M",
+   "后量子安全/量子软件",
+   9.4
+  ],
+  [
+   21,
+   "SXGC.TO",
+   "Southern Cross Gold",
+   "8.40",
+   "+7.01%",
+   "2.27B",
+   "黄金勘探(澳洲)",
+   1.9
+  ],
+  [
+   22,
+   "AMD.TO",
+   "AMD CDR",
+   "12.60",
+   "+6.96%",
+   "1.07T*",
+   "半导体(CDR)",
+   0.6
+  ],
+  [
+   23,
+   "TALA.TO",
+   "Talamore Mining",
+   "5.61",
+   "+6.86%",
+   "968M",
+   "铜矿开发",
+   1.2
+  ],
+  [
+   24,
+   "CTGO.TO",
+   "Contango Silver and Gold",
+   "15.63",
+   "+6.62%",
+   "528M",
+   "金银(阿拉斯加)",
+   2.4
+  ],
+  [
+   25,
+   "MACK.V",
+   "Mackay Gold and Silver",
+   "2.79",
+   "+6.08%",
+   "247M",
+   "金银勘探",
+   4.3
+  ],
+  [
+   26,
+   "LRCX.TO",
+   "Lam Research CDR",
+   "18.47",
+   "+5.85%",
+   "354B*",
+   "半导体设备(CDR)",
+   0.7
+  ],
+  [
+   27,
+   "MU.TO",
+   "Micron CDR",
+   "33.26",
+   "+5.82%",
+   "1.31T*",
+   "存储芯片(CDR)",
+   1.2
+  ],
+  [
+   28,
+   "FAR.TO",
+   "Foraco International",
+   "2.20",
+   "+5.77%",
+   "215M",
+   "矿业钻探服务",
+   0.5
+  ],
+  [
+   29,
+   "HMMC.TO",
+   "Hemlo Mining",
+   "4.60",
+   "+5.75%",
+   "1.36B",
+   "黄金(安大略Hemlo)",
+   1.0
+  ],
+  [
+   30,
+   "MLP.V",
+   "Millennial Potash",
+   "2.40",
+   "+5.73%",
+   "284M",
+   "钾肥(加蓬)",
+   0.7
+  ]
+ ],
+ "losers": [
+  [
+   1,
+   "MSTR.TO",
+   "Strategy CDR",
+   "4.80",
+   "-15.42%",
+   "50.5B*",
+   "比特币财库(CDR)",
+   4.9
+  ],
+  [
+   2,
+   "COIN.TO",
+   "Coinbase CDR",
+   "5.85",
+   "-9.86%",
+   "34.6B*",
+   "加密交易所(CDR)",
+   2.1
+  ],
+  [
+   3,
+   "ET.TO",
+   "Evertz Technologies",
+   "11.59",
+   "-9.66%",
+   "878M",
+   "广播视频设备",
+   4.6
+  ],
+  [
+   4,
+   "KEEL.TO",
+   "Keel Infrastructure",
+   "2.27",
+   "-9.20%",
+   "1.40B",
+   "比特币矿机转AI数据中心",
+   1.6
+  ],
+  [
+   5,
+   "GRGD.TO",
+   "Groupe Dynamite",
+   "55.79",
+   "-8.88%",
+   "6.07B",
+   "女装零售",
+   1.5
+  ],
+  [
+   6,
+   "DOO.TO",
+   "BRP",
+   "81.20",
+   "-8.14%",
+   "5.78B",
+   "动力运动车辆",
+   2.9
+  ],
+  [
+   7,
+   "EM.V",
+   "Errington Metals",
+   "3.93",
+   "-7.96%",
+   "219M",
+   "金属勘探",
+   1.8
+  ],
+  [
+   8,
+   "VCM.TO",
+   "Vecima Networks",
+   "11.06",
+   "-7.83%",
+   "269M",
+   "宽带接入设备",
+   5.1
+  ],
+  [
+   9,
+   "DSG.TO",
+   "Descartes Systems",
+   "125.95",
+   "-6.99%",
+   "10.8B",
+   "物流软件",
+   1.8
+  ],
+  [
+   10,
+   "HUT.TO",
+   "Hut 8",
+   "91.66",
+   "-5.26%",
+   "11.0B",
+   "比特币矿机/AI数据中心",
+   1.1
+  ],
+  [
+   11,
+   "APPS.TO",
+   "AppLovin CDR",
+   "12.50",
+   "-5.23%",
+   "199B*",
+   "广告科技(CDR)",
+   0.6
+  ],
+  [
+   12,
+   "SNOW.TO",
+   "Snowflake CDR",
+   "20.12",
+   "-5.09%",
+   "150B*",
+   "数据云(CDR)",
+   8.2
+  ],
+  [
+   13,
+   "ATZ.TO",
+   "Aritzia",
+   "156.47",
+   "-5.00%",
+   "17.7B",
+   "女装零售",
+   1.1
+  ],
+  [
+   14,
+   "CRM.TO",
+   "Salesforce CDR",
+   "13.82",
+   "-4.89%",
+   "225B*",
+   "企业软件(CDR)",
+   6.1
+  ],
+  [
+   15,
+   "SGML.V",
+   "Sigma Lithium",
+   "6.44",
+   "-4.73%",
+   "726M",
+   "锂(巴西)",
+   1.0
+  ],
+  [
+   16,
+   "AP-UN.TO",
+   "Allied Properties REIT",
+   "3.99",
+   "-4.55%",
+   "828M",
+   "办公REIT",
+   1.2
+  ],
+  [
+   17,
+   "HIVE.TO",
+   "HIVE Digital",
+   "2.18",
+   "-4.39%",
+   "604M",
+   "比特币矿机/AI算力",
+   1.1
+  ],
+  [
+   18,
+   "CRON.TO",
+   "Cronos Group",
+   "4.55",
+   "-4.21%",
+   "1.67B",
+   "大麻",
+   0.8
+  ],
+  [
+   19,
+   "GTII.CN",
+   "Green Thumb",
+   "9.34",
+   "-4.11%",
+   "2.05B",
+   "美国大麻(MSO)",
+   0.6
+  ],
+  [
+   20,
+   "TSAT.TO",
+   "Telesat",
+   "64.91",
+   "-4.01%",
+   "3.34B",
+   "卫星通信",
+   0.7
+  ],
+  [
+   21,
+   "CAD.V",
+   "Colonial Coal",
+   "2.21",
+   "-3.91%",
+   "410M",
+   "焦煤(BC)",
+   0.6
+  ],
+  [
+   22,
+   "TD.TO",
+   "TD Bank",
+   "160.49",
+   "-3.88%",
+   "262B",
+   "大型银行",
+   0.9
+  ],
+  [
+   23,
+   "FISV.TO",
+   "Fiserv CDR",
+   "5.52",
+   "-3.83%",
+   "43.3B*",
+   "支付科技(CDR)",
+   1.0
+  ],
+  [
+   24,
+   "TI.TO",
+   "Titan Mining",
+   "2.01",
+   "-3.83%",
+   "207M",
+   "锌矿(纽约州)",
+   0.5
+  ],
+  [
+   25,
+   "T.TO",
+   "TELUS",
+   "14.28",
+   "-3.45%",
+   "22.7B",
+   "电信",
+   0.9
+  ],
+  [
+   26,
+   "CURA.TO",
+   "Curaleaf",
+   "10.51",
+   "-3.13%",
+   "2.79B",
+   "美国大麻(MSO)",
+   0.4
+  ],
+  [
+   27,
+   "HOOD.TO",
+   "Robinhood CDR",
+   "11.87",
+   "-3.02%",
+   "96.7B*",
+   "零售券商/加密(CDR)",
+   1.8
+  ],
+  [
+   28,
+   "META.TO",
+   "Meta CDR",
+   "33.10",
+   "-2.99%",
+   "2.35T*",
+   "社交/AI(CDR)",
+   0.4
+  ],
+  [
+   29,
+   "ASTL.TO",
+   "Algoma Steel",
+   "7.21",
+   "-2.83%",
+   "760M",
+   "钢铁",
+   0.4
+  ],
+  [
+   30,
+   "CDR.TO",
+   "Condor Energies",
+   "3.48",
+   "-2.79%",
+   "302M",
+   "油气(中亚)",
+   0.3
+  ]
+ ],
+ "table_notes": [
+  "*带星号的市值为美股母公司总市值（CDR 为加元对冲存托凭证，按加股计入榜单）。NBIS/ANTH/SNOW/FTNT 为近期新挂牌 CDR，量比基数不足（90 日均量缺失，SNOW/FTNT 用 30 日均量代替，NBIS/ANTH 留空）。",
+  "NovaGold NG.TO：TradingView 显示 +10.7% 系其缺失 12/02 日线所致，实际 12/03 单日 +3.20%（Yahoo/NYSE 一致），未入榜。",
+  "Yahoo 筛选器遗漏了约 18 只仅在 TradingView 出现的 CDR（SNDK/NBIS/FTNT/ANTH/LRCX/MSTR/COIN/APPS/SNOW/FISV/HOOD/BOFA 等），已按规则 6 用 TV type=dr 查询补入。"
+ ],
+ "sectors_html": "<ul><li><strong>网络安全 / 后量子加密主线爆发</strong>：NSA 周三下午警告 AI 进展对现有加密体系构成\"重大威胁\"，亚马逊、Anthropic、苹果、谷歌、微软、OpenAI、甲骨文、Cloudflare 八巨头联署呼吁加速迁移至后量子加密。美股 CRWD/PANW 双双涨 14%+，CDR 同步大涨（CRWD.TO +13.5%、PANW.TO +14.1%、FTNT.TO +11.3%、CSCO.TO +7.5%、IBM.TO +8.7%）；加本土量子/后量子概念接力——QNC.V +38%（两日累计 +68%）、BTQ.NE +7%（昨 +33%）、XNDU.TO +9%。</li><li><strong>并购驱动：Capital Power</strong> 获 Apollo + CPP Investments 以每股 $85 现金私有化（股权价值约 $140 亿、含债 $210 亿），较前收盘溢价 23%，CPX.TO +19.7% 至 $82.56；同业 TransAlta TA.TO +8.5% 被重估。</li><li><strong>财报驱动涨幅</strong>：Tecsys TCS.TO +11% 创新高（Q2 营收/EBITDA 双超预期、上调全年指引）；Abaxx ABXX.TO +15.8%（11 月交易所成交量再增 4%，Q4 已超 Q3 全季）。TerraVest TVK.TO +10% 无明确公告。</li><li><strong>AI 硬件 CDR 走强</strong>：SNDK +12.3%、NBIS +12.2%、AMD +7%、MU +5.8%、LRCX +5.9%，存储/算力链延续。贵金属勘探个股温和跟涨（SXGC、CTGO、MACK、HMMC）。</li><li><strong>跌幅榜：加密链暴跌</strong>——比特币跌向 $52,000，Strategy MSTR.TO -15.4%、COIN.TO -9.9%、HOOD.TO -3%，加本土矿机 KEEL.TO -9.2%、HUT.TO -5.3%、HIVE.TO -4.4%。</li><li><strong>财报不及预期</strong>：Evertz ET.TO -9.7%（Q2 EPS $0.13 vs 预期 $0.25，营收 miss）；BRP DOO.TO -8.1%（营收/EPS 大超预期但毛利率因 232 条款关税降 450bp，下调全年 EBITDA 指引）；Descartes DSG.TO -7%（Q3 EPS $0.58 vs 预期 $0.69，连续第 7 季 miss）；TD.TO -3.9%（Q4 创纪录年度但单季 miss，派息上调 3.6%）。</li><li><strong>软件板块受 Salesforce 拖累</strong>：CRM Q4 指引低于预期（-4.9%），带崩 SNOW.TO -5.1%（自身 beat&raise 但被板块情绪拖累）、APPS -5.2%、DSG。女装零售 Groupe Dynamite GRGD.TO -8.9%（12/8 才出财报，昨日 +5.2% 后回吐）、Aritzia ATZ.TO -5%。</li></ul>",
+ "anomalies_html": "<ul><li>🔥 <strong>CPX.TO</strong> 量比 11.1（+19.7%）：Apollo/CPP $85 现金私有化，并购套利盘涌入，成交 580 万股 vs 日均 52 万。</li><li>🔥 <strong>BTQ.NE</strong> 量比 9.4（+7.3%）：后量子加密主题连续第二日爆量（昨 +33%），NSA 警告直接利好。</li><li>🔥 <strong>PANW.TO</strong> 量比 8.5（+14.1%）：Palo Alto 美股创历史新高，CDR 成交 45 万份 vs 日均 5.3 万。</li><li>🔥 <strong>SNOW.TO</strong> 量比 8.2（-5.1%）：Snowflake 财报夜后 CDR 放量；注意该 CDR 为新挂牌，基数为 30 日均量，参考性打折。</li><li>⚠️ <strong>QNC.V</strong> 量比 6.9（+38.3%）：NSA 后量子迁移呼吁 + Plurilock 并购落地，两日翻倍级行情。</li><li>⚠️ <strong>CRM.TO</strong> 量比 6.1（-4.9%）：Salesforce Q4 指引 miss，美股盘前一度 -9%。</li><li>⚠️ <strong>VCM.TO</strong> 量比 5.1（-7.8%）：Vecima 无当日公告，小盘薄量，疑似大单砸盘。</li><li>⚠️ <strong>MSTR.TO</strong> 量比 4.9（-15.4%）：比特币跌破 $52K，Strategy 财库杠杆风险再定价。</li><li>⚠️ <strong>ET.TO</strong> 量比 4.6（-9.7%）：Evertz Q2 大幅 miss。</li><li>⚠️ <strong>MACK.V</strong> 量比 4.3（+6.1%）：金银勘探小盘，无公告。</li><li>⚠️ <strong>CSCO.TO</strong> 3.8 / <strong>XNDU.TO</strong> 3.5 / <strong>IBM.TO</strong> 3.4：同属网络安全/量子主题放量。</li><li>⚠️ <strong>WJX.TO</strong> 量比 3.1（+7.5%）：Wajax 无公告，工业分销补涨。</li></ul>",
+ "digest": "网络安全/后量子主线爆发（QNC +38%、PANW/CRWD CDR +14%），Capital Power 获 $85 私有化 +19.7%；加密链暴跌（MSTR -15%、KEEL -9%），Evertz/BRP/Descartes/TD 财报承压。"
+}
