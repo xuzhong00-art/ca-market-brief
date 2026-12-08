@@ -2,7 +2,7 @@
 import json, re, datetime, sys
 from collections import Counter
 r = json.load(open("data/_raw.json"))
-TODAY = "2026-12-07"
+TODAY = "2026-12-08"
 def day(ts):
     return datetime.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None
 def norm(n):
