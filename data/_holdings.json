@@ -1,0 +1,48 @@
+{
+  "_note": "持仓明细（用户 2026-12-14 提供截图）。qty/avg_cost 变动时手动改这里；现价与盈亏由 scripts/market_status.py 每日自动计算。",
+  "accounts": [
+    {
+      "name": "加股账户", "currency": "CAD",
+      "positions": [
+        {"sym": "DFN.TO",  "name": "Dividend 15 Split Corp A",  "qty": 2800,  "avg_cost": 6.9771},
+        {"sym": "RS.TO",   "name": "Real Estate Split Corp A",  "qty": 1875,  "avg_cost": 9.1396},
+        {"sym": "MRK.TO",  "name": "Merck CDR",                 "qty": 500,   "avg_cost": 32.00},
+        {"sym": "PSLV.TO", "name": "Sprott Physical Silver",    "qty": 300,   "avg_cost": 30.7133},
+        {"sym": "SBC.TO",  "name": "Brompton Split Banc A",     "qty": 759,   "avg_cost": 12.029},
+        {"sym": "SAP.TO",  "name": "Saputo",                    "qty": 150,   "avg_cost": 41.3066},
+        {"sym": "GPUS.V",  "name": "Alset AI Ventures",         "qty": 4300,  "avg_cost": 1.1522},
+        {"sym": "LUN.TO",  "name": "Lundin Mining",             "qty": 120,   "avg_cost": 38.2133},
+        {"sym": "SNV.V",   "name": "Sonoro Energy",             "qty": 50000, "avg_cost": 0.0802},
+        {"sym": "TOI.V",   "name": "Topicus.com",               "qty": 20,    "avg_cost": 188.6995}
+      ]
+    },
+    {
+      "name": "美股账户", "currency": "USD",
+      "positions": [
+        {"sym": "IBM", "name": "IBM", "qty": 18, "avg_cost": 218.035}
+      ]
+    }
+  ],
+  "indices": [
+    {"sym": "^GSPTSE", "name": "S&P/TSX 综合"},
+    {"sym": "^SPCDNX", "name": "TSX 创业板"},
+    {"sym": "^GSPC",   "name": "标普 500"},
+    {"sym": "^IXIC",   "name": "纳斯达克"},
+    {"sym": "^DJI",    "name": "道琼斯"},
+    {"sym": "CL=F",    "name": "WTI 原油"},
+    {"sym": "GC=F",    "name": "黄金"},
+    {"sym": "SI=F",    "name": "白银"},
+    {"sym": "CAD=X",   "name": "USD/CAD"}
+  ],
+  "sectors": [
+    {"sym": "XEG.TO", "name": "能源"},
+    {"sym": "XFN.TO", "name": "金融"},
+    {"sym": "XIT.TO", "name": "科技"},
+    {"sym": "XMA.TO", "name": "材料"},
+    {"sym": "XGD.TO", "name": "黄金股"},
+    {"sym": "XBM.TO", "name": "基本金属"},
+    {"sym": "XUT.TO", "name": "公用事业"},
+    {"sym": "XRE.TO", "name": "REIT"},
+    {"sym": "XST.TO", "name": "必需消费"}
+  ]
+}

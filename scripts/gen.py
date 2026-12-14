@@ -49,12 +49,58 @@ def render_table(rows):
     out.append('</tbody></table></div>')
     return "".join(out)
 
+def pc(v, nd=2):
+    """signed % cell"""
+    if v is None: return '<td>–</td>'
+    cls = "up" if v > 0 else ("down" if v < 0 else "")
+    return f'<td class="chg {cls}">{v:+.{nd}f}%</td>'
+
+def fmt_price(p):
+    return f"{p:,.2f}" if p >= 1 else f"{p:.3f}"
+
+def render_status_table(rows, label="名称"):
+    out = [f'<div class="tablebox"><table><thead><tr><th>{label}</th><th>现价</th>'
+           '<th>当日</th><th>5日</th><th>1月</th><th>52周高</th><th>距高点</th></tr></thead><tbody>']
+    for r in rows:
+        out.append(f'<tr><td class="sym">{html.escape(r["name"])}</td><td>{fmt_price(r["price"])}</td>'
+                   f'{pc(r["chg1d"])}{pc(r["chg5d"])}{pc(r["chg1m"])}'
+                   f'<td>{fmt_price(r["high52"])}</td>{pc(r["dd52"], 1)}</tr>')
+    out.append('</tbody></table></div>')
+    return "".join(out)
+
+def render_holdings(accts):
+    out = []
+    for a in accts:
+        cur = a["currency"]
+        out.append(f'<h3>{html.escape(a["name"])}（{cur}）· 市值 {a["total_value"]:,.0f} · '
+                   f'成本 {a["total_book"]:,.0f} · 盈亏 <span class="{"up" if a["total_gl"]>=0 else "down"}">'
+                   f'{a["total_gl"]:+,.0f}（{a["total_gl_pct"]:+.2f}%）</span></h3>')
+        out.append('<div class="tablebox"><table><thead><tr><th>代码</th><th>股数</th><th>成本</th><th>现价</th>'
+                   '<th>市值</th><th>盈亏%</th><th>占比</th><th>当日</th><th>5日</th><th>1月</th><th>距52周高</th></tr></thead><tbody>')
+        for r in a["rows"]:
+            out.append(f'<tr><td class="sym">{html.escape(r["sym"])}</td><td>{r["qty"]:,}</td>'
+                       f'<td>{fmt_price(r["avg_cost"])}</td><td>{fmt_price(r["price"])}</td>'
+                       f'<td>{r["mkt_value"]:,.0f}</td>{pc(r["gl_pct"])}<td>{r["weight"]:.1f}%</td>'
+                       f'{pc(r["chg1d"])}{pc(r["chg5d"])}{pc(r["chg1m"])}{pc(r["dd52"], 1)}</tr>')
+        out.append('</tbody></table></div>')
+    return "".join(out)
+
 def render_page(d):
     state = d.get("market_state", "")
     state_cls = "" if state == "REGULAR" else " closed"
     note = f'<div class="card" style="border-color:var(--warn)">{d["note"]}</div>' if d.get("note") else ""
     tnotes = "".join(f'<p class="note">{html.escape(n)}</p>' for n in d.get("table_notes", []))
     vrn = f'<p class="note">{html.escape(d["vr_note"])}</p>' if d.get("vr_note") else ""
+    overview = ""
+    if d.get("indices") or d.get("sectors"):
+        overview = '<h2>🌐 指数与板块状态</h2>'
+        if d.get("indices"): overview += '<h3>主要指数 / 商品</h3>' + render_status_table(d["indices"], "指数")
+        if d.get("sectors"): overview += '<h3>TSX 板块（iShares 板块 ETF 代理）</h3>' + render_status_table(d["sectors"], "板块")
+        overview += '<p class="note">5日/1月 = 相对 5 / 21 个交易日前收盘；距高点 = 相对过去 52 周最高价（盘中高）的回撤。</p>'
+    holdings = ""
+    if d.get("holdings"):
+        holdings = '<h2>💼 持仓状态</h2>' + render_holdings(d["holdings"])
+        holdings += '<p class="note">现价为快照时价格；盈亏按 data/_holdings.json 的股数与均价计算，与券商页面可能有小数位差异。</p>'
     return f"""<!DOCTYPE html>
 <html lang="zh">
 <head>
@@ -72,6 +118,8 @@ def render_page(d):
 </div></header>
 <div class="wrap">
 {note}
+{overview}
+{holdings}
 <h2 class="up">📈 涨幅 Top 30</h2>
 {render_table(d["gainers"])}
 <h2 class="down">📉 跌幅 Top 30</h2>
