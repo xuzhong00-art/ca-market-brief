@@ -1,0 +1,1002 @@
+{
+ "date": "2026-12-14",
+ "weekday": "周一",
+ "snapshot": "2026-12-14 10:00 ET · 开盘约30分钟",
+ "market_state": "REGULAR",
+ "vr_note": "量比 = 当日成交量 ÷（3 个月日均量 × 已开盘时长占比≈7.7%）。⚠️≥3，🔥≥8。早盘窗口短，低流动性股票的量比易被少数几笔交易放大，解读需结合绝对成交额；CDR 量比以 TSX 挂牌的 Yahoo 3 个月均量为基数。",
+ "gainers": [
+  [
+   1,
+   "QNC.V",
+   "Quantum eMotion",
+   "2.43",
+   "+15.71%",
+   "554M",
+   "量子随机数/网络安全",
+   10.9
+  ],
+  [
+   2,
+   "XNDU.TO",
+   "Xanadu Quantum",
+   "3.98",
+   "+13.07%",
+   "1.3B",
+   "量子计算",
+   4.4
+  ],
+  [
+   3,
+   "SNDK.TO",
+   "SanDisk CDR",
+   "17.97",
+   "+8.52%",
+   "140.1B*",
+   "存储 CDR",
+   7.1
+  ],
+  [
+   4,
+   "ISO.TO",
+   "IsoEnergy",
+   "9.54",
+   "+7.67%",
+   "626M",
+   "铀勘探(萨省)",
+   2.3
+  ],
+  [
+   5,
+   "CRWV.TO",
+   "CoreWeave CDR",
+   "8.15",
+   "+6.26%",
+   "35.6B*",
+   "AI云算力 CDR",
+   4.3
+  ],
+  [
+   6,
+   "CAPT.V",
+   "Capitan Silver",
+   "2.06",
+   "+6.19%",
+   "265M",
+   "白银勘探",
+   16.8
+  ],
+  [
+   7,
+   "MU.TO",
+   "Micron CDR",
+   "34.91",
+   "+5.79%",
+   "1309.9B*",
+   "存储芯片 CDR",
+   7.4
+  ],
+  [
+   8,
+   "MRV.TO",
+   "Marvell CDR",
+   "25.36",
+   "+5.75%",
+   "183.7B*",
+   "数据中心芯片 CDR",
+   4.2
+  ],
+  [
+   9,
+   "GEV.TO",
+   "GE Vernova CDR",
+   "48.24",
+   "+5.53%",
+   "263.8B*",
+   "美股CDR·电力设备",
+   3.9
+  ],
+  [
+   10,
+   "ORAC.TO",
+   "Oracle CDR",
+   "5.03",
+   "+5.46%",
+   "433.5B*",
+   "软件/云 CDR",
+   7.3
+  ],
+  [
+   11,
+   "STC.TO",
+   "Sangoma Technologies",
+   "7.08",
+   "+5.43%",
+   "238M",
+   "通信软件(并购中)",
+   33.9
+  ],
+  [
+   12,
+   "TA.TO",
+   "TransAlta",
+   "21.37",
+   "+5.12%",
+   "6.8B",
+   "独立发电",
+   1.8
+  ],
+  [
+   13,
+   "EFR.TO",
+   "Energy Fuels",
+   "8.00",
+   "+4.99%",
+   "2.1B",
+   "铀/稀土",
+   2.9
+  ],
+  [
+   14,
+   "RFA.TO",
+   "RFA Financial",
+   "22.65",
+   "+4.62%",
+   "1.0B",
+   "金融服务",
+   8.4
+  ],
+  [
+   15,
+   "EFX.TO",
+   "Enerflex",
+   "28.76",
+   "+4.47%",
+   "3.5B",
+   "天然气压缩/发电设备",
+   1.6
+  ],
+  [
+   16,
+   "GRGD.TO",
+   "Groupe Dynamite",
+   "71.84",
+   "+4.42%",
+   "9.3B",
+   "女装零售",
+   4.0
+  ],
+  [
+   17,
+   "ANET.TO",
+   "Arista Networks CDR",
+   "35.26",
+   "+4.38%",
+   "342.3B*",
+   "网络设备 CDR",
+   5.7
+  ],
+  [
+   18,
+   "SDE.TO",
+   "Spartan Delta",
+   "13.84",
+   "+4.37%",
+   "2.8B",
+   "油气(蒙尼/杜弗奈)",
+   6.2
+  ],
+  [
+   19,
+   "HUT.TO",
+   "Hut 8",
+   "83.95",
+   "+4.33%",
+   "10.1B",
+   "比特币矿机/AI数据中心",
+   2.3
+  ],
+  [
+   20,
+   "TSLA.TO",
+   "Tesla CDR",
+   "31.34",
+   "+4.19%",
+   "1981.0B*",
+   "电动车 CDR",
+   7.5
+  ],
+  [
+   21,
+   "NBIS.TO",
+   "Nebius CDR",
+   "12.51",
+   "+4.08%",
+   "38.1B*",
+   "AI云算力 CDR",
+   7.0
+  ],
+  [
+   22,
+   "AFN.TO",
+   "Ag Growth International",
+   "11.00",
+   "+3.87%",
+   "208M",
+   "农业设备",
+   2.1
+  ],
+  [
+   23,
+   "SHOP.TO",
+   "Shopify",
+   "240.32",
+   "+3.83%",
+   "309.2B",
+   "电商软件",
+   2.1
+  ],
+  [
+   24,
+   "BB.TO",
+   "BlackBerry",
+   "15.70",
+   "+3.64%",
+   "9.2B",
+   "网络安全/车载软件",
+   3.3
+  ],
+  [
+   25,
+   "ESI.TO",
+   "Ensign Energy Services",
+   "4.16",
+   "+3.48%",
+   "766M",
+   "油服(钻井)",
+   0.9
+  ],
+  [
+   26,
+   "CLS.TO",
+   "Celestica",
+   "301.00",
+   "+3.44%",
+   "38.0B",
+   "AI服务器/电子制造",
+   1.8
+  ],
+  [
+   27,
+   "CEGS.TO",
+   "Constellation Energy CDR",
+   "15.84",
+   "+3.33%",
+   "118.1B*",
+   "核电/公用事业 CDR",
+   5.1
+  ],
+  [
+   28,
+   "ATZ.TO",
+   "Aritzia",
+   "158.50",
+   "+3.16%",
+   "17.9B",
+   "服饰零售",
+   0.7
+  ],
+  [
+   29,
+   "PET.TO",
+   "Pet Valu Holdings",
+   "24.97",
+   "+3.10%",
+   "1.7B",
+   "宠物用品零售",
+   2.1
+  ],
+  [
+   30,
+   "VNP.TO",
+   "5N Plus",
+   "34.45",
+   "+3.05%",
+   "3.1B",
+   "特种半导体材料",
+   0.8
+  ]
+ ],
+ "losers": [
+  [
+   1,
+   "BTQ.NE",
+   "BTQ Technologies",
+   "2.10",
+   "-23.36%",
+   "315M",
+   "量子安全/区块链",
+   31.1
+  ],
+  [
+   2,
+   "BMY.TO",
+   "Bristol-Myers Squibb CDR",
+   "20.12",
+   "-8.79%",
+   "179.6B*",
+   "制药 CDR",
+   30.7
+  ],
+  [
+   3,
+   "HG.CN",
+   "HydroGraph",
+   "3.56",
+   "-6.56%",
+   "1.3B",
+   "石墨烯",
+   1.0
+  ],
+  [
+   4,
+   "WGX.TO",
+   "Westgold Resources",
+   "5.44",
+   "-6.04%",
+   "5.1B",
+   "黄金生产(西澳)",
+   3.2
+  ],
+  [
+   5,
+   "BA.TO",
+   "Boeing CDR",
+   "24.78",
+   "-5.49%",
+   "180.4B*",
+   "航空制造·CDR",
+   11.5
+  ],
+  [
+   6,
+   "HMMC.TO",
+   "Hemlo Mining",
+   "3.96",
+   "-5.26%",
+   "1.2B",
+   "黄金(安大略)",
+   0.6
+  ],
+  [
+   7,
+   "DRX.TO",
+   "ADF Group",
+   "22.58",
+   "-4.77%",
+   "645M",
+   "钢结构制造(魁北克)",
+   7.6
+  ],
+  [
+   8,
+   "GAU.TO",
+   "Galiano Gold",
+   "2.93",
+   "-4.56%",
+   "768M",
+   "黄金生产(加纳)",
+   2.2
+  ],
+  [
+   9,
+   "MOON.V",
+   "Blue Moon Metals",
+   "3.39",
+   "-4.51%",
+   "372M",
+   "钨/铜锌(美国/挪威)",
+   0.6
+  ],
+  [
+   10,
+   "MSA.TO",
+   "Mineros",
+   "7.19",
+   "-4.13%",
+   "2.1B",
+   "黄金生产(哥伦比亚)",
+   1.4
+  ],
+  [
+   11,
+   "USA.TO",
+   "Americas Gold & Silver",
+   "2.62",
+   "-4.04%",
+   "896M",
+   "银矿(美国/墨西哥)",
+   0.8
+  ],
+  [
+   12,
+   "TECK-B.TO",
+   "Teck Resources",
+   "74.64",
+   "-3.87%",
+   "36.6B",
+   "铜锌",
+   1.1
+  ],
+  [
+   13,
+   "APM.TO",
+   "Andean Precious Metals",
+   "4.06",
+   "-3.79%",
+   "601M",
+   "贵金属(玻利维亚/加州)",
+   0.6
+  ],
+  [
+   14,
+   "SSRM.TO",
+   "SSR Mining",
+   "35.18",
+   "-3.75%",
+   "7.0B",
+   "黄金生产",
+   0.9
+  ],
+  [
+   15,
+   "ECOR.TO",
+   "Ecora Resources",
+   "2.35",
+   "-3.69%",
+   "587M",
+   "矿业权利金",
+   25.0
+  ],
+  [
+   16,
+   "ABRA.TO",
+   "AbraSilver Resource",
+   "8.73",
+   "-3.54%",
+   "1.4B",
+   "白银开发(阿根廷)",
+   0.4
+  ],
+  [
+   17,
+   "CG.TO",
+   "Centerra Gold",
+   "27.58",
+   "-3.53%",
+   "5.3B",
+   "黄金",
+   1.1
+  ],
+  [
+   18,
+   "HSLV.TO",
+   "Highlander Silver",
+   "5.18",
+   "-3.36%",
+   "1.1B",
+   "白银勘探",
+   1.1
+  ],
+  [
+   19,
+   "IVN.TO",
+   "Ivanhoe Mines",
+   "6.35",
+   "-3.35%",
+   "9.1B",
+   "铜(刚果金)",
+   1.6
+  ],
+  [
+   20,
+   "LUN.TO",
+   "Lundin Mining",
+   "24.96",
+   "-3.29%",
+   "21.1B",
+   "铜(智利/阿根廷)",
+   2.0
+  ],
+  [
+   21,
+   "FM.TO",
+   "First Quantum",
+   "26.87",
+   "-3.28%",
+   "22.4B",
+   "铜(赞比亚/巴拿马)",
+   1.2
+  ],
+  [
+   22,
+   "AEM.TO",
+   "Agnico Eagle",
+   "241.71",
+   "-3.25%",
+   "122.2B",
+   "金矿龙头",
+   1.3
+  ],
+  [
+   23,
+   "CERT.V",
+   "Cerrado Gold",
+   "2.09",
+   "-3.24%",
+   "298M",
+   "黄金生产",
+   0.9
+  ],
+  [
+   24,
+   "FTN.TO",
+   "Financial 15 Split A",
+   "9.27",
+   "-3.24%",
+   "723M",
+   "分级基金(金融)",
+   16.3
+  ],
+  [
+   25,
+   "CADY.TO",
+   "Cadillac Mines",
+   "3.98",
+   "-3.16%",
+   "1.1B",
+   "黄金勘探(魁北克)",
+   2.0
+  ],
+  [
+   26,
+   "CS.TO",
+   "Capstone Copper",
+   "8.59",
+   "-3.16%",
+   "6.6B",
+   "铜(智利/美国)",
+   1.3
+  ],
+  [
+   27,
+   "MG.TO",
+   "Magna International",
+   "90.42",
+   "-3.14%",
+   "23.4B",
+   "汽车零部件",
+   1.1
+  ],
+  [
+   28,
+   "OGC.TO",
+   "OceanaGold",
+   "34.42",
+   "-3.14%",
+   "7.6B",
+   "金矿(多国)",
+   0.9
+  ],
+  [
+   29,
+   "FDY.TO",
+   "Faraday Copper",
+   "3.12",
+   "-3.11%",
+   "1.3B",
+   "铜开发(亚利桑那)",
+   2.1
+  ],
+  [
+   30,
+   "HBM.TO",
+   "Hudbay Minerals",
+   "26.04",
+   "-3.09%",
+   "11.6B",
+   "铜(秘鲁/马尼托巴)",
+   0.7
+  ]
+ ],
+ "table_notes": [
+  "*带星号的市值为美股母公司总市值的加元换算（CDR 为加元对冲存托凭证，按加股计入榜单）；CDR 现价/涨跌/成交量取 .TO 主挂牌（Yahoo v7 quote）。",
+  "Yahoo 筛选器 160 行 regularMarketTime 全部为 12/14 当日时间戳，本期无停牌僵尸数据需剔除。CDR 补查（TV type=dr）新增 SanDisk、CoreWeave、Marvell、GE Vernova、Arista、Nebius、Constellation Energy、Bristol-Myers、Boeing、Netflix 等 .TO 挂牌进入候选池。",
+  "TradingView 交叉验证：60 只方向逐只一致（TV 延迟 15 分钟，幅度略有差异）。TV 榜单未收录的 RFA/AFN/ESI/PDN/JOY/DRX/MOON/APM/ECOR/CERT/FTN/CS/NUAG/OGG 经 TV 单票查询确认均有 12/14 当日成交、方向一致，保留；其中 DRX.TO（Yahoo $22.58/-4.77% vs TV $23.79/+0.34%）为低流动性股早盘报价跳动，以 Yahoo 实时为准，待收盘确认。",
+  "BTQ.NE 为 NEO 挂牌（美股主挂牌 Nasdaq: BTQ），NEO 成交稀疏、前收盘价滞后，-23% 中含对美股上周连跌（12/11 -13%）的补跌成分，非单日真实跌幅；TV 市值字段（$7.9M）为错误口径，表中市值取 Yahoo。"
+ ],
+ "sectors_html": "<ul><li><strong>大盘：</strong>TSX 早盘 -0.13% 至 34,666，上周五收 34,712（-0.38%）后继续在 34,700 附近盘整；纳指 +0.96%，AI/半导体反弹带动。商品：WTI +1.3% 至 $78.2（上周五因伊朗谈判预期跌 6% 后反弹），黄金 -0.9% 至 $3,712、白银 -1.9% 至 $42.9、铜 -1.5% 至 $5.38——贵金属与基本金属同跌，是今日跌幅榜的主旋律。</li><li><strong>涨幅榜主线一：量子/AI 硬件 + 美股芯片 CDR 反弹。</strong>Quantum eMotion +15.7%（$2.43，量比 10.8 🔥）、Xanadu +13.1%（$3.98，量比 4.4 ⚠️）领涨——量子板块 12/4 以来连跌一周后超跌反弹，QNC 上周连发 PQC 迁移服务 + eShield-Q 上架 AWS/Google Cloud 两条公告，叠加 Plurilock 并购完成。美股 AI 链 CDR 集体跟涨：SanDisk CDR +8.5%（美股 SNDK +8%，存储股 Musk 质疑内存价格见顶后的反弹）、CoreWeave +6.3%、Micron +5.8%（量比 7.4 ⚠️）、Marvell +5.8%、Oracle +5.5%（量比 7.3 ⚠️）、GE Vernova +5.5%、Arista +4.4%、Tesla +4.2%（量比 7.5 ⚠️）、Nebius +4.1%、Broadcom +3.0%；本土 AI/科技同步：Celestica +3.4%、Shopify +3.8%、BlackBerry +3.6%、Hut 8 +4.3%（比特币随风险资产回暖）。</li><li><strong>涨幅榜主线二：铀矿 + 公用事业/电力。</strong>IsoEnergy +7.7%、Energy Fuels +5.0%、Paladin +3.0%、Denison +3.0%（TV 榜 NexGen +3.0%、Cameco +2.9%）——铀板块随 AI 电力需求叙事反弹；TransAlta +5.1%（$21.37，TSX 60 涨幅前列，未见当日公告，随电力/铀板块走强）、Brookfield Renewable BEPC/BEP.UN +2.9%、Constellation Energy CDR +3.3%、Enerflex +4.5%（天然气压缩/发电设备）。</li><li><strong>涨幅榜主线三：事件驱动/个股。</strong>Sangoma +5.4%（$7.085，量比 34 🔥）——BRC/B. Riley 私有化（US$4.925 现金 + 0.04767 股 RILY）12/11 获法院终审及全部监管批准、1 月初交割，股价向对价靠拢，为并购套利补涨；Capitan Silver +6.2%（量比 17 🔥，白银 -1.9% 下逆势，小盘勘探低流动性）；RFA Financial +4.6%（量比 8.4 🔥，低流动性）；Groupe Dynamite +4.4%、Aritzia +3.2%、Pet Valu +3.1% 零售延续上周财报后强势；能源 Spartan Delta +4.4%（量比 6.2 ⚠️）、Suncor/Whitecap/Ovintiv/Kelt +2% 随油价反弹。</li><li><strong>跌幅榜主线一：贵金属 + 基本金属全线回落，占跌幅榜 30 只中的 22 只。</strong>金 -0.9%/银 -1.9%/铜 -1.5%，上周四暴跌后周五反弹的矿业股再度走弱：Westgold -6.0%（澳洲金矿，ASX 同步回落）、Hemlo -5.3%、Galiano -4.6%、Mineros -4.1%、Americas Gold & Silver -4.0%、SSR Mining -3.8%、AbraSilver -3.5%、Centerra -3.5%、Highlander Silver -3.4%、Agnico -3.3%、Cadillac -3.2%、OceanaGold -3.1%、IAMGOLD -2.8%、Eldorado -2.7%；基本金属：Teck -3.9%、Ivanhoe -3.4%、Lundin -3.3%、First Quantum -3.3%、Capstone -3.2%、Faraday -3.1%、Hudbay -3.1%、Blue Moon -4.5%、Ecora Royalties -3.7%（量比 25 🔥，TSX 低流动性）。</li><li><strong>跌幅榜主线二：个股事件。</strong>BTQ Technologies -23.4%（NEO 挂牌，量比 31 🔥）——后量子安全概念股，美股主挂牌上周连跌（12/11 -13% 跌破 50 日线），NEO 稀疏成交补跌；Bristol-Myers CDR -8.8%（量比 31 🔥）——盘前公布与 J&J 合作的新型抗凝药 milvexian 三期 LIBREXIA-STROKE 试验未达主要终点（未能降低复发性卒中），美股 BMY 早盘 -8~-10%，叠加上周 Sotyktu 狼疮二期数据参半；Boeing CDR -5.5%（量比 11.5 🔥，美股 BA 跟跌）；HydroGraph -6.6%（CSE 石墨烯高贝塔，上周四 -9.8% 后续跌）；ADF Group -4.8%（上周财报 +7.8% 后获利回吐，报价跳动大）；Magna -3.1%（汽车零部件）；Netflix CDR -3.0%。</li><li><strong>跌幅榜主线三：分级基金放量。</strong>Financial 15 Split A -3.2%（$9.27，量比 17 🔥，15.4 万股 vs 日均 12.3 万）、Canadian Banc A -2.7%（第 34 名，量比 12 🔥）——金融股分级基金 A 类份额在银行股平盘下放量下跌，留意 12 月配息/NAV 公告；Dundee Corp -2.9%。</li></ul>",
+ "anomalies_html": "<ul><li><strong>口径提示：</strong>开盘仅 30 分钟，量比按 7.7% 时长占比放大，低流动性股票几笔成交即可触发 🔥；以下按绝对成交额与事件相关度排序。</li><li>🔥 <strong>STC.TO 量比 34</strong>（+5.43%，27 万股 vs 日均 10.3 万）：Sangoma，BRC Group 私有化 12/11 获安省高院终审 + 全部监管批准，预计 2027 年 1 月初交割并从 TSX/Nasdaq 退市；对价 US$4.925 现金 + 0.04767 股 RILY，今日为并购套利资金收窄价差的放量买入，上行空间已基本锁定。</li><li>🔥 <strong>BMY.TO 量比 31</strong>（-8.79%，2.0 万股 vs 日均 0.85 万）：Bristol-Myers CDR，milvexian（与 J&J 合作的 XIa 因子抗凝药）三期卒中二级预防试验失败，美股 BMY 早盘 -8~-10%，CDR 同步。该 CDR 日均成交极低，量比数值失真但方向为真实事件驱动。</li><li>🔥 <strong>BTQ.NE 量比 31</strong>（-23.36%，27 万股 vs 日均 11.3 万）：BTQ Technologies，NEO 挂牌成交稀疏、前收滞后，-23% 为对美股主挂牌上周连跌（12/4 -14%、12/11 -13%）的集中补跌；后量子/比特币量子概念股自 12/3 高点已腰斩，无当日公告。</li><li>🔥 <strong>ECOR.TO 量比 25</strong>（-3.69%，3.6 万股 vs 日均 1.9 万）：Ecora Royalties（伦敦主挂牌，基本金属权利金），TSX 挂牌流动性极低，几笔成交即触发；跟随铜/金属回落，无公告。</li><li>🔥 <strong>CAPT.V 量比 17</strong>（+6.19%，6.9 万股 vs 日均 5.3 万）：Capitan Silver，白银 -1.9% 下逆势上涨的小盘银矿勘探股，未见当日公告，低流动性放大。</li><li>🔥 <strong>FTN.TO 量比 17</strong>（-3.24%，15.4 万股）/ <strong>BK.TO 量比 12</strong>（-2.71%，21.7 万股）：Financial 15 Split A / Canadian Banc A，金融股分级基金 A 类份额同步放量下跌；上周四大跌后银行股今日基本持平，分级 A 类下跌更像是杠杆份额的持有人减仓/配息前调仓，关注 Quadravest 12 月配息公告与 NAV。</li><li>🔥 <strong>BA.TO 量比 11.5</strong>（-5.49%，7.0 万股 vs 日均 7.9 万）：Boeing CDR，跟随美股 BA 早盘下跌，未见单一公告。</li><li>🔥 <strong>QNC.V 量比 10.8</strong>（+15.71%，50 万股 vs 日均 60 万）：Quantum eMotion，量子/PQC 板块一周回调后反弹，上周 PQC 迁移服务 + eShield-Q 上架 AWS/Google Cloud 两条公告，Plurilock 并购完成后首个商业化动作；绝对成交为榜单前列，为今日最具含金量的放量上涨。</li><li>🔥 <strong>RFA.TO 量比 8.4</strong>（+4.62%，2.0 万股）：RFA Financial，低流动性金融股，无公告，不宜解读。</li><li>⚠️ <strong>DRX.TO 量比 7.8</strong>（-4.77%，3.4 万股）：ADF Group，上周四财报日 +7.8% 后获利回吐，TV 同时显示 +0.3%，早盘报价跳动大，待收盘确认。</li><li>⚠️ <strong>MU.TO 7.4 / ORAC.TO 7.3 / TSLA.TO 7.5 / SNDK.TO 7.1 / NBIS.TO 7.0 / AVGO.TO 6.2</strong>：美股 AI/芯片 CDR 集体放量上涨（+3~8.5%），加拿大投资者借 CDR 追美股科技反弹，Micron 124 万股、AMD 63 万股、Broadcom 61 万股为 CDR 成交最大。</li><li>⚠️ <strong>SDE.TO 量比 6.2</strong>（+4.37%，43.7 万股）：Spartan Delta，油价 +1.3% 下能源股放量领涨，无公告。</li><li>⚠️ <strong>XNDU.TO 量比 4.4</strong>（+13.07%，36 万股）：Xanadu 随量子板块反弹，与 QNC 同步。</li><li>⚠️ <strong>HG.CN 量比 1.0（全日口径 0.07）/ WGX.TO 3.2 / HMMC.TO 0.6</strong>：跌幅榜前列的 HydroGraph、Westgold、Hemlo 中仅 Westgold 略有放量（-6.0%，ASX 金矿同步），其余为缩量下跌。</li></ul>",
+ "digest": "量子/AI 芯片 CDR 反弹领涨（Quantum eMotion +15.7% 🔥、Xanadu +13%、SanDisk CDR +8.5%、Micron/Oracle/Tesla CDR 放量）+ 铀矿/电力（IsoEnergy +7.7%、TransAlta +5.1%）；Sangoma 并购套利量比 34 🔥。贵金属+基本金属占跌幅榜 22 席（Westgold -6%、Teck -3.9%、Agnico -3.3%），BTQ -23%（NEO 补跌）、Bristol-Myers CDR -8.8%（milvexian 试验失败）、金融分级基金 FTN/BK 放量齐跌。",
+ "holdings": [
+  {
+   "name": "加股账户",
+   "currency": "CAD",
+   "rows": [
+    {
+     "sym": "DFN.TO",
+     "name": "Dividend 15 Split Corp A",
+     "price": 8.14,
+     "chg1d": -1.09,
+     "chg5d": -1.93,
+     "chg1m": -5.46,
+     "high52": 9.67,
+     "dd52": -15.82,
+     "qty": 2800,
+     "avg_cost": 6.9771,
+     "mkt_value": 22792.0,
+     "gl": 3256.12,
+     "gl_pct": 16.67,
+     "weight": 28.16
+    },
+    {
+     "sym": "RS.TO",
+     "name": "Real Estate Split Corp A",
+     "price": 8.35,
+     "chg1d": -0.12,
+     "chg5d": -2.34,
+     "chg1m": -2.57,
+     "high52": 10.8,
+     "dd52": -22.69,
+     "qty": 1875,
+     "avg_cost": 9.1396,
+     "mkt_value": 15656.25,
+     "gl": -1480.5,
+     "gl_pct": -8.64,
+     "weight": 19.35
+    },
+    {
+     "sym": "MRK.TO",
+     "name": "Merck CDR",
+     "price": 30.36,
+     "chg1d": -1.33,
+     "chg5d": -4.38,
+     "chg1m": -7.3,
+     "high52": 34.9,
+     "dd52": -13.01,
+     "qty": 500,
+     "avg_cost": 32.0,
+     "mkt_value": 15180.0,
+     "gl": -820.0,
+     "gl_pct": -5.13,
+     "weight": 18.76
+    },
+    {
+     "sym": "PSLV.TO",
+     "name": "Sprott Physical Silver",
+     "price": 20.075,
+     "chg1d": -1.83,
+     "chg5d": -4.99,
+     "chg1m": -10.94,
+     "high52": 52.26,
+     "dd52": -61.59,
+     "qty": 300,
+     "avg_cost": 30.7133,
+     "mkt_value": 6022.5,
+     "gl": -3191.49,
+     "gl_pct": -34.64,
+     "weight": 7.44
+    },
+    {
+     "sym": "SBC.TO",
+     "name": "Brompton Split Banc A",
+     "price": 10.91,
+     "chg1d": -1.18,
+     "chg5d": -5.13,
+     "chg1m": -14.23,
+     "high52": 15.4609,
+     "dd52": -29.43,
+     "qty": 759,
+     "avg_cost": 12.029,
+     "mkt_value": 8280.69,
+     "gl": -849.32,
+     "gl_pct": -9.3,
+     "weight": 10.23
+    },
+    {
+     "sym": "SAP.TO",
+     "name": "Saputo",
+     "price": 44.65,
+     "chg1d": -0.4,
+     "chg5d": -1.52,
+     "chg1m": -1.82,
+     "high52": 46.37,
+     "dd52": -3.71,
+     "qty": 150,
+     "avg_cost": 41.3066,
+     "mkt_value": 6697.5,
+     "gl": 501.51,
+     "gl_pct": 8.09,
+     "weight": 8.28
+    },
+    {
+     "sym": "GPUS.V",
+     "name": "Alset AI Ventures",
+     "price": 0.17,
+     "chg1d": 3.03,
+     "chg5d": 21.43,
+     "chg1m": -8.11,
+     "high52": 0.8,
+     "dd52": -78.75,
+     "qty": 4300,
+     "avg_cost": 1.1522,
+     "mkt_value": 731.0,
+     "gl": -4223.46,
+     "gl_pct": -85.25,
+     "weight": 0.9
+    },
+    {
+     "sym": "LUN.TO",
+     "name": "Lundin Mining",
+     "price": 25.0,
+     "chg1d": -3.14,
+     "chg5d": -3.88,
+     "chg1m": -13.43,
+     "high52": 45.74,
+     "dd52": -45.34,
+     "qty": 120,
+     "avg_cost": 38.2133,
+     "mkt_value": 3000.0,
+     "gl": -1585.6,
+     "gl_pct": -34.58,
+     "weight": 3.71
+    },
+    {
+     "sym": "SNV.V",
+     "name": "Sonoro Energy",
+     "price": 0.015,
+     "chg1d": -25.0,
+     "chg5d": -25.0,
+     "chg1m": -25.0,
+     "high52": 0.1,
+     "dd52": -85.0,
+     "qty": 50000,
+     "avg_cost": 0.0802,
+     "mkt_value": 750.0,
+     "gl": -3260.0,
+     "gl_pct": -81.3,
+     "weight": 0.93
+    },
+    {
+     "sym": "TOI.V",
+     "name": "Topicus.com",
+     "price": 91.03,
+     "chg1d": -1.04,
+     "chg5d": -1.5,
+     "chg1m": -9.42,
+     "high52": 130.25,
+     "dd52": -30.11,
+     "qty": 20,
+     "avg_cost": 188.6995,
+     "mkt_value": 1820.6,
+     "gl": -1953.39,
+     "gl_pct": -51.76,
+     "weight": 2.25
+    }
+   ],
+   "total_value": 80930.54,
+   "total_book": 94536.67,
+   "total_gl": -13606.13,
+   "total_gl_pct": -14.39
+  },
+  {
+   "name": "美股账户",
+   "currency": "USD",
+   "rows": [
+    {
+     "sym": "IBM",
+     "name": "IBM",
+     "price": 274.17,
+     "chg1d": -0.41,
+     "chg5d": 2.27,
+     "chg1m": 12.06,
+     "high52": 332.46,
+     "dd52": -17.53,
+     "qty": 18,
+     "avg_cost": 218.035,
+     "mkt_value": 4935.06,
+     "gl": 1010.43,
+     "gl_pct": 25.75,
+     "weight": 100.0
+    }
+   ],
+   "total_value": 4935.06,
+   "total_book": 3924.63,
+   "total_gl": 1010.43,
+   "total_gl_pct": 25.75
+  }
+ ],
+ "indices": [
+  {
+   "sym": "^GSPTSE",
+   "name": "S&P/TSX 综合",
+   "price": 34711.11,
+   "chg1d": -0.0,
+   "chg5d": -1.66,
+   "chg1m": -3.86,
+   "high52": 37069.1016,
+   "dd52": -6.36
+  },
+  {
+   "sym": "^SPCDNX",
+   "name": "TSX 创业板",
+   "price": 743.39,
+   "chg1d": -0.48,
+   "chg5d": -2.22,
+   "chg1m": -6.9,
+   "high52": 1177.21,
+   "dd52": -36.85
+  },
+  {
+   "sym": "^GSPC",
+   "name": "标普 500",
+   "price": 7114.59,
+   "chg1d": 0.69,
+   "chg5d": -1.49,
+   "chg1m": -6.29,
+   "high52": 7844.52,
+   "dd52": -9.3
+  },
+  {
+   "sym": "^IXIC",
+   "name": "纳斯达克",
+   "price": 23856.541,
+   "chg1d": 1.14,
+   "chg5d": 0.13,
+   "chg1m": -5.95,
+   "high52": 27722.75,
+   "dd52": -13.95
+  },
+  {
+   "sym": "^DJI",
+   "name": "道琼斯",
+   "price": 49056.66,
+   "chg1d": 0.13,
+   "chg5d": -2.71,
+   "chg1m": -6.2,
+   "high52": 54744.3281,
+   "dd52": -10.39
+  },
+  {
+   "sym": "CL=F",
+   "name": "WTI 原油",
+   "price": 78.02,
+   "chg1d": 1.06,
+   "chg5d": -4.38,
+   "chg1m": -12.08,
+   "high52": 119.48,
+   "dd52": -34.7
+  },
+  {
+   "sym": "GC=F",
+   "name": "黄金",
+   "price": 3705.8,
+   "chg1d": -1.01,
+   "chg5d": -2.09,
+   "chg1m": -4.62,
+   "high52": 5586.2002,
+   "dd52": -33.66
+  },
+  {
+   "sym": "SI=F",
+   "name": "白银",
+   "price": 42.7,
+   "chg1d": -1.37,
+   "chg5d": -4.33,
+   "chg1m": -14.55,
+   "high52": 121.3,
+   "dd52": -64.8
+  },
+  {
+   "sym": "CAD=X",
+   "name": "USD/CAD",
+   "price": 1.4426,
+   "chg1d": 0.13,
+   "chg5d": 1.38,
+   "chg1m": 1.16,
+   "high52": 1.444,
+   "dd52": -0.1
+  }
+ ],
+ "sectors": [
+  {
+   "sym": "XEG.TO",
+   "name": "能源",
+   "price": 26.8,
+   "chg1d": 1.67,
+   "chg5d": -3.21,
+   "chg1m": -6.59,
+   "high52": 31.72,
+   "dd52": -15.51
+  },
+  {
+   "sym": "XFN.TO",
+   "name": "金融",
+   "price": 88.4,
+   "chg1d": -0.16,
+   "chg5d": -2.75,
+   "chg1m": -8.33,
+   "high52": 98.39,
+   "dd52": -10.15
+  },
+  {
+   "sym": "XIT.TO",
+   "name": "科技",
+   "price": 78.88,
+   "chg1d": 1.72,
+   "chg5d": 5.01,
+   "chg1m": -2.56,
+   "high52": 86.55,
+   "dd52": -8.86
+  },
+  {
+   "sym": "XMA.TO",
+   "name": "材料",
+   "price": 39.85,
+   "chg1d": -2.04,
+   "chg5d": -5.03,
+   "chg1m": -5.52,
+   "high52": 55.72,
+   "dd52": -28.48
+  },
+  {
+   "sym": "XGD.TO",
+   "name": "黄金股",
+   "price": 50.12,
+   "chg1d": -2.34,
+   "chg5d": -5.15,
+   "chg1m": -4.35,
+   "high52": 69.9,
+   "dd52": -28.3
+  },
+  {
+   "sym": "XBM.TO",
+   "name": "基本金属",
+   "price": 26.15,
+   "chg1d": -2.13,
+   "chg5d": -4.04,
+   "chg1m": -12.6,
+   "high52": 42.34,
+   "dd52": -38.24
+  },
+  {
+   "sym": "XUT.TO",
+   "name": "公用事业",
+   "price": 40.06,
+   "chg1d": 0.45,
+   "chg5d": 0.23,
+   "chg1m": 7.83,
+   "high52": 40.27,
+   "dd52": -0.52
+  },
+  {
+   "sym": "XRE.TO",
+   "name": "REIT",
+   "price": 15.98,
+   "chg1d": 0.63,
+   "chg5d": -0.68,
+   "chg1m": 1.91,
+   "high52": 17.54,
+   "dd52": -8.89
+  },
+  {
+   "sym": "XST.TO",
+   "name": "必需消费",
+   "price": 70.0,
+   "chg1d": -0.16,
+   "chg5d": -0.75,
+   "chg1m": 0.52,
+   "high52": 72.0,
+   "dd52": -2.78
+  }
+ ]
+}
